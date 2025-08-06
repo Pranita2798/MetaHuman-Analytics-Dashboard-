@@ -172,10 +172,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Modern dashboard design principles from leading monitoring platforms
 - React and TypeScript communities for excellent tooling and documentation
 
-## 📞 Support
-
-For support, questions, or feature requests, please open an issue on GitHub or contact the development team.
-
----
-
 **MetaHuman Analytics Dashboard** - Professional system monitoring made simple and beautiful.
